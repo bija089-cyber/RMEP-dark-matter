@@ -437,17 +437,11 @@ Status of the section. The factual content — classificatory delimitations: a f
 The frame position (6.1) obliges the hypothesis to show its place explicitly among existing approaches: what it borrows, what it leaves untouched, and from what it demarcates itself. The present subsection carries out this comparison for five directions covering the key approaches of contemporary fundamental physics and the nearest class of competitors in the reading of data. The principle of comparison is single: for each direction, a point of agreement, a point of difference, and a consequence for the hypothesis are fixed.
 
 |Direction|Point of agreement|Point of difference|Consequence for the hypothesis|
-
 |---|---|---|---|
-
 |Standard Model and GR|The domain of applicability is retained in full; all measured quantities are accepted as they are (5.1)|The standard picture contains no two-level accounting and no class of discharge events|The hypothesis superimposes an interpretation without altering the theories; conflict is impossible by construction (6.1)|
-
 |Loop quantum gravity|Space-time as a discrete geometric structure at the Planck scale (4.2)|Only the compatibility of the framework is borrowed, not the apparatus: spin networks and dynamical equations are not used|Reliance on a direction, not on a theory; the hypothesis remains independent of its fate|
-
 |Inflationary cosmology|The dynamic role of the vacuum in key events (3.2)|A discharge is not a phase transition: the mechanics of returning to the background differs from a change of phase (3.2)|The hypothesis neither asserts nor denies inflation; borrowing phase-transition signatures is forbidden (3.2)|
-
 |Superstring programs|Recognition of the need for a fundamental level below the observable fields|The hypothesis introduces no entities beyond the frame (rule of honesty No. 2, 4.1); extra dimensions are not postulated|Neutral coexistence: the programs do not intersect in obligations|
-
 |Dynamic dark energy models (quintessence and relatives)|Vacuum energy may evolve in time — a shared conclusion consistent with the DESI signal (5.2)|These models introduce a new field with its own equations; the frame adds no new fields — the evolution belongs to the state of the medium (1.1), not to a new ingredient|DESI data are read by the frame as agreement in direction, without borrowing parametric forms of the equation of state; quantitative modeling is not an obligation of the frame (5.1)|
 
 Notes to the table. The row "Standard Model and GR" is the principal one for the status of the hypothesis: agreement here is not a concession but the foundation of the construction, since the entire observable picture (2.3) must remain intact. The row "loop quantum gravity" reflects the borrowing made in 4.2 — with an explicit note on its limits: the hypothesis uses only the compatibility of the framework and does not inherit the unresolved questions of that program (4.2: compatibility, not confirmation). The row "inflation" fixes the demarcation made in 3.2; its content is not new, but in the status table it acquires the function of an obligation — rule two of subsection 3.2 applies to all subsequent sections, including the present table. The row "superstrings" is the least loaded: the programs do not conflict, since they operate at different levels of description, and the hypothesis neither disputes their right to exist nor borrows their apparatus. The row "dynamic dark energy" is the nearest in subject: it is the only row of the table where the opponent works with the very same measured data (5.2), which makes it the reference point for the claim of "alternative readings" — the difference is drawn not over facts but over the design of the explanatory element: a new field or the state of the already-accepted medium (1.1). The related programs of emergent gravity are not placed in a separate row: they intersect with the frame in the general idea of a lower level, but contain neither the class of discharges nor two-level accounting, and are not used in the present document; their status is neighborhood without comparison under a single principle.
@@ -511,17 +505,11 @@ The present subsection introduces the empirical wing of the construction and est
 The correspondence of notions. The frame and the RMEP describe one substrate at different levels of detail; the correspondence of notions is fixed explicitly:
 
 |The frame (present document)|RMEP|
-
 |---|---|
-
 |Empty-space energy as a medium abiding in its lowest state (1.1–1.2)|Empty-space energy as the carrier of regulation|
-
 |Stable configurations of accumulated excesses (2.3, 4.2)|Local configurations of the vacuum (condensates)|
-
 |The gravitational action of configurations as part of the observable level (2.3)|The dust-like gravitational response — the phenomenon standardly attributed to dark matter|
-
 |Accumulation in the vicinity of existing stable structures (4.2, 4.3)|The link of the scales and amplitudes of configurations to the baryonic state (the scale link)|
-
 |The preservation of GR and the Standard Model at the observable level (2.3, 5.1, 6.1)|The preservation of standard GR in the relativistic formulation; the condensate as ordinary mass in the energy–momentum tensor|
 
 The bilateral connection. The connection between the frame and the RMEP works in both directions, and both sides are independent of one another in origin.
