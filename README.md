@@ -78,4 +78,7 @@ Energy. Version 5.0. DOI: 10.5281/zenodo.24443470
 
 Distributed under the terms chosen at repository creation (recommended: CC BY 4.0 for the text).
 
+## Documents
 
+- **RMEP_6.0_Sbornik_v7.md** — Russian version: full collection (abstract, sections 1–7, conclusion, references)
+- **RMEP_6.0_Sbornik_EN_final.md** — English version (translation of the same collection)
