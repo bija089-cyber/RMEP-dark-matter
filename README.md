@@ -73,8 +73,9 @@ Model and general relativity: all measured quantities are accepted without recal
 
 ## Citation
 
-RMEP: The Regulatory Model of Empty-Space Energy and Its Connection with Dark Matter and Dark
-Energy. Version 5.0. DOI: 10.5281/zenodo.24443470
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24443470.svg)](https://doi.org/10.5281/zenodo.24443470)
+
+RMEP: The Regulatory Model of Empty-Space Energy and Its Connection with Dark Matter and Dark Energy. Version 5.0. DOI: 10.5281/zenodo.24443470
 
 ## License
 
