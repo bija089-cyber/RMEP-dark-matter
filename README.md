@@ -28,12 +28,12 @@ Key elements of the construction:
 
 ## Reading order
 
-1. **[RMEP_frame_EN.md](RMEP_frame_EN.md)** — the frame hypothesis, full English translation
-   (RMEP 6.0, "The Ocean and the Threshold"). The main document.
-2. **[RMEP_frame_RU.md](RMEP_frame_RU.md)** — the frame hypothesis, Russian original.
-3. **[RMEP_5.0_EN_final_v2.md](RMEP_5.0_EN_final_v2.md)** — the canonical (quantitative) version
-   of the RMEP, v5.0 (English).
-4. **[RMEP_5.0_RU.md](RMEP_5.0_RU.md)** — the canonical (quantitative) version, Russian original.
+1. **RMEP_6.0_Sbornik_EN_final.md** — the main document: the full RMEP 6.0 collection (abstract, sections 1–7, conclusion, references).
+2. **RMEP_6.0_Sbornik_v7.md** — the same collection, Russian version.
+3. **RMEP_frame_EN.md** — the frame hypothesis, English translation ("The Ocean and the Threshold").
+4. **RMEP_frame_RU.md** — the frame hypothesis, Russian original.
+5. **RMEP_5.0_EN_final_v2.md** — the canonical (quantitative) version of the RMEP, v5.0 (English).
+6. **RMEP_5.0_RU.md** — the canonical (quantitative) version, Russian original.
 
 The frame and the canonical version describe one substrate at two levels of detail: the frame is
 qualitative, the canonical version is quantitative. They are independent parts of one construction:
