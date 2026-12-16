@@ -73,9 +73,16 @@ Model and general relativity: all measured quantities are accepted without recal
 
 ## Citation
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24443470.svg)](https://doi.org/10.5281/zenodo.24443470)
+If you use this work, please cite the relevant Zenodo record:
 
-RMEP: The Regulatory Model of Empty-Space Energy and Its Connection with Dark Matter and Dark Energy. Version 5.0. DOI: 10.5281/zenodo.24443470
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25241977-blue)](https://doi.org/10.5281/zenodo.25241977)
+*Version 6.0 (current)*
+
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24443470-blue)](https://doi.org/10.5281/zenodo.24443470)
+*Version 5.0*
+
+To cite the latest version regardless of updates, use the concept DOI:
+[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24443469-blue)](https://doi.org/10.5281/zenodo.24443469)
 
 ## License
 
