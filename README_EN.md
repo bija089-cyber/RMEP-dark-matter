@@ -69,7 +69,6 @@ global failure; every text specifies which numbering it uses.
 - `RMEP_frame_EN.md` — the frame hypothesis (EN)
 - `RMEP_5.0_RU.md` — the main work, Russian version (5.0, November 2026)
 - `RMEP_5.0_EN_final_v5.md` — the English version
-- `RMEP_glossary.md` — glossary of RMEP terms
 - `fit_galaxies.py` — rotation-curve fitting on the SPARC catalog (RMEP vs NFW)
 - `rmep_model.py` — the regulation model (condensate profile)
 - `rmep_blackhole.py` — strong-field test (Section 9.3)
@@ -83,6 +82,32 @@ global failure; every text specifies which numbering it uses.
 - `figure_2_5_RU.png` — the dynamic hysteresis of the medium under cyclic excitation (RU labels)
 - `figure_5_8_1_EN.png` — the regulation scale α on the SPARC sample: free fit of 146 galaxies vs the prediction (6.8); median ≈ 8 kpc (EN labels)
 - `figure_9_1_1_EN.png` — illustration of the relativistic formulation of RMEP (four panels: condensate profile, metric at the horizon, potential, velocities)
+
+## Figures
+
+![The critical isotherm: the family of energy curves and the continuous polarization curve near the critical point (σ_c ≈ 0.682)](figure_2_1_RU.png)
+
+*Fig. 1. The critical isotherm (labels in Russian).*
+
+![The energy functional in three regimes and the existence threshold: condensate vs mc²](figure_2_2_RU.png)
+
+*Fig. 2. The energy functional in three regimes and the existence threshold (labels in Russian).*
+
+![The medium memory after the explosive discharge: the drainage ends at 12.6 Gyr](figure_2_4_RU.png)
+
+*Fig. 3. The medium memory after the explosive discharge (labels in Russian).*
+
+![The dynamic hysteresis of the medium under cyclic excitation](figure_2_5_RU.png)
+
+*Fig. 4. The dynamic hysteresis of the medium (labels in Russian).*
+
+![The regulation scale α on the SPARC sample: the free fit of 146 galaxies vs the prediction (6.8), median ≈ 8 kpc](figure_5_8_1_EN.png)
+
+*Fig. 5. The regulation scale α on the SPARC sample (labels in English).*
+
+![Illustration of the relativistic formulation of RMEP (four panels: the condensate profile, the metric at the horizon, the potential, the velocities)](figure_9_1_1_EN.png)
+
+*Fig. 6. The relativistic formulation of RMEP (labels in English).*
 
 ## Reproducing the calculations
 
@@ -111,8 +136,7 @@ Open questions and the program of further checks are in Section 13 of the work.
 ## Citation
 
 RMEP: The Regulatory Model of Empty-Space Energy and Its Connection with Dark Matter and Dark
-Energy. Version 5.0. DOI: 10.5281/zenodo.24443470 (a single Zenodo record covers the whole
-corpus, including the framework part 6.0).
+Energy. Version 5.0. DOI: 10.5281/zenodo.24443470
 
 ## License
 
