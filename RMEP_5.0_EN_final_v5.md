@@ -739,7 +739,7 @@ Table 6.8.1. Examples of the divergence of the prescribed scale (6.8) from the d
 
 A note to the table: in the dwarfs, the law (6.8) prescribes a scale smaller than the actual one by 1.5–2 orders of magnitude — the fit at a fixed α diverges from the rotation curve by hundreds of units of χ² with an almost ideal free fit (χ² of the order of units). In the massive spiral, the divergence is moderate and the law is close to the admissible: the picture agrees with the conclusion of 6.8.4 about the concentration of the divergence in the low-mass galaxies.
 
-![](https://raw.githubusercontent.com/bija089-cyber/RMEP-dark-matter/main/figure_6_8_1_EN.png)
+![](https://raw.githubusercontent.com/bija089-cyber/RMEP-dark-matter/main/figure_5_8_1_EN.png)
 
 **Fig. 6.8.1.** The scale of regulation α as a function of the maximal rotation velocity: the points — the results of the free fit of the RMEP profile over the SPARC sample (146 non-degenerate solutions; an independent recomputation); the red dashed line — the prescription (6.8) with A = 5 kpc, k = 1.89; the gray band — the median level of the actual scales (~8 kpc). The free fit does not reproduce the power-law growth of α(V_max) prescribed by (6.8): the actual scales remain at the level of units–tens of kpc over the whole range of masses, whereas (6.8) collapses α toward zero in the dwarfs (V_max < 60 km/s) and overestimates it in the massive spirals. The status of (6.8) — a working assumption (6.8.4).
 
@@ -1114,7 +1114,7 @@ In strong gravitational fields (R ~ r_s, where r_s is the Schwarzschild radius),
 
 **The key conclusion:** the black holes require no modification of the standard theory. The properties of the horizon, the Hawking radiation, the thermodynamics are preserved, since the condensate is an ordinary source with a finite density, incapable of competing with the curvature at the horizon. The black holes in the RMEP are the nodes of the return of energy (0.6.6, 7.8), untouched by the regulation itself. An open question: the dynamics of φ in the vicinity of the hole — the accretion of the condensate, possible bound cloud-like configurations (analogous to the superradiance effects of axions, known in standard physics); the formulation — in the program of Section 13.
 
-![](https://raw.githubusercontent.com/bija089-cyber/RMEP-dark-matter/main/figure_9_1_EN.png)
+![](https://raw.githubusercontent.com/bija089-cyber/RMEP-dark-matter/main/figure_9_1_1_EN.png)
 
 **Figure 9.1.** An illustration of the relativistic formulation of the RMEP. (a) — the profile of the vacuum component ρ_reg(R)/ρ_0 = e^(−R/α) for α = 2, 5, 8 kpc: a maximum of the density in the center, an exponential fall toward the periphery (the scale α — a parameter of the concrete galaxy, 6.8.4). (b) — the metric function g_tt near the horizon of a supermassive black hole: the standard solution against the RMEP with the account of the condensate; a discrepancy at the level of 10⁻²⁴–10⁻²⁶ for the typical holes and ≲10⁻¹⁹ for the limiting ones (9.3). (c) — the weak-field limit: the total potential Φ = Φ_N + Φ_reg against the purely baryonic Φ_N; the contribution of the regulation is harmonic in the center, Keplerian at the periphery (9.2). (d) — the same in a log scale of the velocities: a flat segment in the transition zone and the predicted fall at R ≳ 3α (6.8.8).
 
