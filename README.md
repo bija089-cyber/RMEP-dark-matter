@@ -1,94 +1,77 @@
+# RMEP-dark-matter
 
-# RMEP — Regulatory Model of Empty-Space Energy
+Гипотеза РМЭП (регуляторная модель энергии пустоты): альтернативный подход к проблеме тёмной материи, в котором недостающий гравитационный вклад галактик объясняется не невидимыми частицами, а релаксирующей конфигурацией вакуумоподобной компоненты, следящей за барионным потенциалом.
 
-**Two Scales of Energy: The Accumulation–Discharge Hypothesis of the Vacuum Medium**
-Working title: *The Ocean and the Threshold*. Base document for RMEP 6.0.
+## О работе
 
-## About
+Модель проверена подгонкой профиля регуляции по полной выборке каталога SPARC (175 галактик, 3391 точка данных). При равном числе свободных параметров профиль РМЭП описывает кривые вращения существенно лучше стандартного NFW-профиля: РМЭП выигрывает в 107 случаях против 31, ничьих 37. Ключевые элементы:
 
-The RMEP is a frame hypothesis that unites dark matter and dark energy in the behavior of a single
-substrate: empty-space energy. The medium abides in its lowest state; the observable level forms as
-a response to its local rearrangements, and the accumulation and discharge of excesses constitute
-the mechanics that leaves the observable picture unchanged.
+- локальная вакуумная компонента с экспоненциальным профилем ρ_0·exp(−R/α) и плоским ядром;
+- масштаб регуляции α, связанный с максимальной скоростью вращения (рабочее допущение α ≈ 5 кпк·(V_max/100 км/с)^1,89; независимая проверка конкретную форму не воспроизводит);
+- релятивистская формулировка: стандартная ОТО, конденсат входит в тензор энергии-импульса как обычная масса (раздел 9);
+- предсказание кеплеровского падения кривых вращения за масштабом регуляции — у 72 из 175 объектов;
+- воспроизведение радиальной корреляции дискрепанса с ускорением (основа RAR, воспроизведение условное);
+- переходное ускорение 0,14·a₀ по порядку величины совпадает с a₀ MOND — без постулирования константы;
+- в космологии модель наследует стандартный фон по построению (H(z), BAO, CMB); различающая сила — в структурных тестах (z ~ 1–2,3, масс-шаг сверхновых Ia, эффект Сакса–Вульфа, DESI по w(z)).
 
-Key elements of the construction:
+## Структура построения
 
-- **Two anchors** — the energy desert (no new thresholds over 17 orders of magnitude between the
-  electroweak and Planck scales) and the density gap of ~10^122 between the Planck density of the
-  substrate (~5·10^113 J/m³) and the observed vacuum component (~10^-9 J/m³), treated as the
-  distance between accounting levels, not as a problem.
-- **Mechanics** — accumulation, threshold, discharge: a substrate (the foam of spacetime) accumulates
-  excess energy; at a local threshold a discharge occurs; the discharge is redistributed so that the
-  observable picture remains unchanged.
-- **Two regimes of one substrate** — dark matter (bound: condensates tied to baryonic systems) and
-  dark energy (unbound: accumulation and discharge in the background).
-- **Falsifiable program** — discriminating positions with refutation conditions named before
-  addressing the data; none of the conditions requires resources unavailable to current surveys
-  (DESI, Euclid, Roman, LSST, MUSE).
+Построение РМЭП состоит из двух частей:
 
-## Reading order
+- **RMEP_frame_RU.md** — рамочная гипотеза РМЭП: общая качественная картина субстрата (энергии пустоты), лестницы порогов и якорей. С неё удобно начинать знакомство с идеей.
+- **RMEP_5.0 (RU/EN)** — каноническая версия: количественное крыло с проверкой на SPARC и программой различающих проверок. Для знакомства с расчётной частью.
 
+Связь частей — двусторонняя и независимая: рамка не выводит модель, модель не доказывает рамку. Нумерации якорей частей независимы: «якорь 0.2» в рамке — величина расхождения ~10¹²², «якорь 0.2» в модели — рождение полей при глобальном сбое; во всех текстах принадлежность уточняется.
 
-1. **[RMEP_6.0_Sbornik_EN_final.md](RMEP_6.0_Sbornik_EN_final.md)** — the main document: the full RMEP 6.0 collection (abstract, sections 1–7, conclusion, references).
-2. **[RMEP_6.0_Sbornik_v7.md](RMEP_6.0_Sbornik_v7.md)** — the same collection, Russian version.
-3. **[RMEP_frame_EN.md](RMEP_frame_EN.md)** — the frame hypothesis, English translation ("The Ocean and the Threshold").
-4. **[RMEP_frame_RU.md](RMEP_frame_RU.md)** — the frame hypothesis, Russian original.
-5. **[RMEP_5.0_EN_final_v2.md](RMEP_5.0_EN_final_v2.md)** — the canonical (quantitative) version of the RMEP, v5.0 (English).
-6. **[RMEP_5.0_RU.md](RMEP_5.0_RU.md)** — the canonical (quantitative) version, Russian original.
+## Структура репозитория
 
+- `RMEP_frame_RU.md` — рамочная гипотеза РМЭП: качественная картина субстрата, лестницы порогов и якорей (RU)
+- `RMEP_frame_EN.md` — английская версия рамочной гипотезы
+- `RMEP_5.0_RU.md` — основная работа, русская версия (5.0, ноябрь 2026)
+- `RMEP_5.0_EN_final_v5.md` — английская версия
+- `RMEP_glossary.md` — глоссарий терминов РМЭП
+- `fit_galaxies.py` — подгонка кривых вращения SPARC (сравнение РМЭП против NFW)
+- `rmep_model.py` — модель регуляции (профиль конденсата)
+- `rmep_blackhole.py` — тест сильного поля (раздел 9.3)
+- `cosmology_test.py` — космологическая проверка
+- `nbody_skeleton.py` — скелет N-body
+- `plot_results.py` — построение графиков
+- `requirements.txt` — зависимости Python
+- `figure_2_1_RU.png` — критическая изотерма: семейство кривых энергии и непрерывный ход поляризации вблизи критической точки (σ_c ≈ 0,682)
+- `figure_2_2_RU.png` — функционал энергии в трёх режимах и порог существования: сгусток против mc²
+- `figure_2_4_RU.png` — память среды после взрывного сброса (конец дренажа — 12,6 млрд лет)
+- `figure_2_5_RU.png` — динамический гистерезис среды при циклическом возбуждении
+- `figure_5_8_1_EN.png` — масштаб регуляции α по выборке SPARC: свободная подгонка 146 галактик против предсказания (6.8); медиана ≈ 8 кпк
+- `figure_9_1_1_EN.png` — иллюстрация релятивистской формулировки РМЭП (четыре панели: профиль конденсата, метрика у горизонта, потенциал, скорости)
 
-The RMEP 6.0 collection unites both levels in one document (abstract, sections 1–7, conclusion, references). The frame and the canonical version describe one substrate at two levels of detail: the frame is
-qualitative, the canonical version is quantitative. They are independent parts of one construction:
-neither proves the other — both rest on the same class of empirical objects.
+Подписи на рисунках `figure_2_*` — русские, на `figure_5_8_1_EN` и `figure_9_1_1_EN` — английские.
 
-## Code
+## Воспроизведение расчётов
 
-| File | Description |
+1. Установить зависимости: `pip install -r requirements.txt`
+2. Запустить подгонку: `python fit_galaxies.py`
+3. Построить графики: `python plot_results.py`
+
+## Статусы результатов
+
+| Блок | Статус |
 |---|---|
-| `rmep_model.py` | Core RMEP model: condensate density profile with a flat core |
-| `fit_galaxies.py` | Rotation-curve fitting on the SPARC catalog (175 galaxies, 3391 points) |
-| `cosmology_test.py` | Cosmological checks (background consistency) |
-| `nbody_skeleton.py` | N-body simulation skeleton |
-| `rmep_blackhole.py` | Black-hole sector checks |
-| `plot_results.py` | Plotting utilities |
-| `requirements.txt` | Python dependencies |
+| Галактический тест SPARC: РМЭП 107 : 31 против NFW | Количественно проверено |
+| Кеплеровский участок кривой вращения (72 из 175) | Количественно проверено |
+| Переходное ускорение 0,14·a₀ | Количественно проверено |
+| Скейлинг α ≈ 5 кпк·(V_max/100)^1,89 | Рабочее допущение |
+| Воспроизведение RAR | Условное воспроизведение |
+| Согласие с H(z), BAO, CMB | Согласовано по построению |
+| Структурные тесты, DESI | Предсказания, ожидание данных |
 
-## Key empirical result
+## Статус работы
 
-Test on the full sample of the SPARC catalog: with an equal number of free parameters, the RMEP
-profile describes the rotation curves substantially better than the standard NFW profile —
-107 wins against 31 losses, 37 ties; median χ²_red 23.2 vs 36.3. The cusp–core problem is solved
-without additional physics, and a finite total regulation mass yields a Keplerian segment of the
-rotation curve in 72 of 175 objects (a discriminating prediction against divergent halos).
+Гипотеза представлена как рабочая: количественно проверена галактическая часть; скопления и линзирование описаны качественно; часть связей — рабочие допущения, не подтверждённые независимой проверкой. Открытые вопросы и программа дальнейших проверок — в разделе 13 работы.
 
-| Figure | Description |
-|---|---|
-| `figure_5_8_1.png` | Illustration from the frame document |
-| `figure_9_1_1.png` | Illustration from the canonical version |
+## Цитирование
 
-## Status
+RMEP: Регуляторная модель энергии пустоты и её связь с тёмной материей и тёмной энергией. Версия 5.0. DOI: 10.5281/zenodo.24443470 (запись Zenodo одна на весь корпус и включает рамочную часть 6.0).
 
-This is a research hypothesis, not an established theory. The frame does not replace the Standard
-Model and general relativity: all measured quantities are accepted without recalculation.
+## Лицензия
 
-## Citation
-
-If you use this work, please cite the relevant Zenodo record:
-
-[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.25241977-blue)](https://doi.org/10.5281/zenodo.25241977)
-*Version 6.0 (current)*
-
-[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24443470-blue)](https://doi.org/10.5281/zenodo.24443470)
-*Version 5.0*
-
-To cite the latest version regardless of updates, use the concept DOI:
-[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.24443469-blue)](https://doi.org/10.5281/zenodo.24443469)
-
-## License
-
-Distributed under the terms chosen at repository creation (recommended: CC BY 4.0 for the text).
-
-## Documents
-
-- **RMEP_6.0_Sbornik_v7.md** — Russian version: full collection (abstract, sections 1–7, conclusion, references)
-- **RMEP_6.0_Sbornik_EN_final.md** — English version (translation of the same collection)
+Тексты распространяются на условиях, выбранных при создании репозитория (рекомендация: CC BY 4.0 для текстовой части).
