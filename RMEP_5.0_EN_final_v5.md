@@ -4,7 +4,7 @@ A scientific hypothesis and its empirical test on the SPARC catalog (175 galaxie
 
 Anonymous work (for peer review)
 
-Version 5.0. Canonical version, consistent with the per-object runs. Updated as of November 2026.
+Version 5.0. Canonical version, consistent with the per-object runs. Updated as of December 2026.
 
 Keywords: dark matter, dark energy, vacuum energy, galaxy rotation curves, cosmological constant, NFW profile, metastable (false) vacuum, SPARC catalog
 
@@ -465,6 +465,8 @@ The contour is closed at the scale of the complete global cycle; within the cycl
 3. **The deferred part:** dark energy remains locked during the cycle; its reserve returns into the medium in the transition between cycles, together with the dissolution of the media (3.2, 3.5).
 
 No part is lost: the law of conservation of energy holds at the scale of the complete cycle, although within the cycle the balance of the individual components is not closed. The local "non-returns" are phase shifts, not leakages out of the system.
+
+**The formal status of the claim — an explicit caveat (December 2026).** The statement "conservation holds at the scale of the complete cycle" is recorded verbally, without an explicit balance equation, and this gap is fixed honestly. Two levels are distinguished. Locally, the covariant formulation of Section 9.4 guarantees the absence of leaks: the exchange between components enters the equations as sources with opposite signs, and ∇^μ[T_μν^baryon + T_μν^φ] = 0 holds identically — by the Gauss theorem, the change of the energy of any body (for example, a projectile crossing an arbitrary region) equals the explicit flux through the boundary of that region; no sink is present. Globally, the claim is stronger than the formalism: in GR a balance of energy on a non-stationary geometry is not defined without additional structure (asymptotic flatness or a timelike Killing vector), and the maximal breakthrough (0.6.4) changes the geometry itself. Therefore the full-cycle balance requires an explicit formulation with a boundary term at the transition between cycles — the program is fixed in 7.17 as an open task. Terminologically: the "closed contour" here is a graph of exchange channels between the components (3.5), not a spatial integration domain; the spatial boundary in the Gauss theorem is an arbitrary region, not a wall of the contour.
 
 **The status of the section: mixed.** The Schwinger mechanism, confinement, the fluctuations of the vacuum — standard physics. The axion ocean as a reservoir, the phase transition as a trigger, the field φ, ΔE, the distribution of the return over three parts — a construction of the RMEP; the quantitative reconciliation (the equation of the chain, the parameters of the condensate, the balance of the channels) is an open task of Sections 6–8. The prediction of 4.6 — falsifiable, the direction is set, the criterion of refutation: a persistent absence of the growth of the ratio of dark energy to dark matter with the cosmological time on reliable data.
 
@@ -992,6 +994,7 @@ The perspective of a complete solution — the construction of a microscopic the
 | 7.12 | The cosmological constraints (CMB, BAO, SNe Ia) | A coherence of f ~ 10⁻⁵; the deviations of the second order | The mass step against the age and the depth of the potential | High — a test on the existing samples (Pantheon+, DES) |
 | 7.13 | The phenomenology of the axion ocean | A window of the masses 6 μeV–6 meV; the couplings — free parameters of the program | The absence of the excess of the M7; the statistical significance | Medium — the fixation of the coupling constants (7.2) |
 | 7.14 | The fine-tuning of the thresholds | Reduced to finite quantities; the potential is phenomenological | The program of concretization of 7.2 (i–iv) | Medium — a micromodel of the potential |
+| 7.17 | An explicit balance equation of the complete cycle | The local identity holds (9.4); the global equation is not written out | The form of Φ_cycle at the transition between cycles (0.6.4) | High — the definition of the boundary of the cycle and the flux (7.17) |
 | — | The explosive regime and the formation of dark energy | The accumulation in the phase of stabilization (7.1, 7.4) and the trigger (7.8) are considered; the cosmological evolution Λ_eff(z) — the planned Sections 9–11 | H(z) and the cluster counter at z > 2 (plan.) | High — a quantitative estimate of τ_Λ (plan.) |
 
 ## 7.16. The plan of the further work
@@ -1004,6 +1007,7 @@ The perspective of a complete solution — the construction of a microscopic the
 - A test on the RAR residuals against the age of the stellar population on the existing sample (7.7) — the least costly of the discriminating tests.
 - An estimate of the share of the baryons destroyed in the astrophysical channels by the modern catalogs of the AGN (7.11).
 - A verification of the statistical significance of the X-ray excess of "the Magnificent Seven" by the archival data (7.13).
+- An explicit formulation of the balance equation of the complete cycle (7.17): the definition of the boundary of the cycle and the form of the flux Φ_cycle.
 
 **The medium-term ones (1–2 years):**
 
@@ -1023,6 +1027,23 @@ The perspective of a complete solution — the construction of a microscopic the
 - A verification of the age trend of the ratio of the components in the late phases (Euclid, Roman) — a direct verification of the prediction of 7.7.
 - A verification of the evolution of the ratio of the dark energy to the dark matter with the cosmological time (4.6, DES, Euclid, LSST).
 - The construction of a microscopic theory of the potential from the properties of the axion-like field — the path to the removal of the phenomenological character of 7.14; an extension of the set of the fields — only upon a detection of the effects requiring a mediator beyond the axion-like field (7.6).
+
+## 7.17. An explicit balance equation for the complete global cycle
+
+The verbal claim of 4.7 ("no part is lost at the scale of the complete cycle") requires a quantitative formulation. The required form:
+
+d/dt (E_medium + E_DM + E_DE) = −Φ_cycle
+
+where E_medium, E_DM, E_DE are the energies of the components of the cycle, and Φ_cycle is the flux through the boundary of the cycle at the transition between phases — by the construction of 3.5, the only channel through which the closedness may be violated.
+
+The program of closing the gap:
+
+- **(a) To define the boundary of the cycle as an integration domain.** The cycle is a graph of exchange channels between the components (3.5: the medium ↔ freely; dark energy — accepts only; dark matter — dosed input, passive output), not a spatial surface. The boundary term refers to the transition between cycles (the maximal breakthrough, 0.6.4), not to a surface in space.
+- **(b) To connect Φ_cycle with the mechanism of the maximal breakthrough.** The dissolution of the medium and the release of the locked reserve (3.2, 3.5) must appear in the equation as an explicit flux, not as a verbal "return together with the dissolution".
+- **(c) To reconcile with the known forms of global conservation in GR.** Asymptotic flatness, Killing vectors, quasi-local definitions; to state explicitly which structure is used in the model and with which caveat.
+- **(d) To reconcile with the local identity of 9.4.** The local law ∇^μ[T_μν^baryon + T_μν^φ] = 0 already guarantees the absence of leaks inside the cycle; the global equation must reduce to it locally and add only the transition-between-cycles term.
+
+**Status: an open task.** The local part is a consequence of the covariant formulation (9.4) and holds identically; the global part is the unclosed element of the balance — precisely it is the formal content behind the verbal claim of 4.7. The task was set in December 2026 following an external review question about the flux of energy through the boundary of a closed contour.
 
 # Section 8. Conclusions
 
