@@ -52,8 +52,14 @@ additional physics. Key elements of the construction:
    Threshold"): the qualitative picture of the substrate, the ladders of thresholds and anchors.
    The natural starting point.
 2. **[RMEP_5.0_EN_final_v5.md](RMEP_5.0_EN_final_v5.md)** — the canonical (quantitative) version,
-   v5.0: the SPARC test and the program of discriminating checks. For the computational part.
-3. **RMEP_frame_RU.md** and **RMEP_5.0_RU.md** — the Russian originals of the same documents.
+   v5.0 (December 2026, with the clarification of Section 4.7 and the open task 7.17 on the
+   explicit balance equation for the complete global cycle): the SPARC test and the program of
+   discriminating checks. For the computational part.
+3. **[RMEP_6.0_Sbornik_EN_final.md](RMEP_6.0_Sbornik_EN_final.md)** — the collected volume of
+   version 6.0: the accumulation–discharge mechanics, the two regimes of one substrate, and the
+   anchors of the frame.
+4. **RMEP_7.0_dokument_final_dovodka_v2.md** — the version 7.0 document, final revision (v2).
+5. RMEP_frame_RU.md and RMEP_5.0_RU.md — the Russian originals of the same documents.
 
 ## Relation between the parts
 
@@ -67,8 +73,13 @@ global failure; every text specifies which numbering it uses.
 
 - `RMEP_frame_RU.md` — the frame hypothesis (RU)
 - `RMEP_frame_EN.md` — the frame hypothesis (EN)
-- `RMEP_5.0_RU.md` — the main work, Russian version (5.0, November 2026)
+- `RMEP_5.0_RU.md` — the main work, Russian version (5.0, December 2026)
 - `RMEP_5.0_EN_final_v5.md` — the English version
+- `RMEP_6.0_Sbornik_v7.md` — the collected volume of version 6.0, Russian version
+- `RMEP_6.0_Sbornik_EN_final.md` — the collected volume of version 6.0, English version
+- `RMEP_7.0_dokument_final_dovodka_v2.md` — the version 7.0 document, final revision (v2)
+- `RMEP_glossary.md` — glossary of RMEP terms
+- `README.md` — the Russian version of this file
 - `fit_galaxies.py` — rotation-curve fitting on the SPARC catalog (RMEP vs NFW)
 - `rmep_model.py` — the regulation model (condensate profile)
 - `rmep_blackhole.py` — strong-field test (Section 9.3)
@@ -85,29 +96,17 @@ global failure; every text specifies which numbering it uses.
 
 ## Figures
 
-![The critical isotherm: the family of energy curves and the continuous polarization curve near the critical point (σ_c ≈ 0.682)](figure_2_1_RU.png)
+![Fig. 1 — The critical isotherm: the family of energy curves and the continuous polarization curve near the critical point (σ_c ≈ 0.682; RU labels)](figure_2_1_RU.png)
 
-*Fig. 1. The critical isotherm (labels in Russian).*
+![Fig. 2 — The energy functional in three regimes and the existence threshold (RU labels)](figure_2_2_RU.png)
 
-![The energy functional in three regimes and the existence threshold: condensate vs mc²](figure_2_2_RU.png)
+![Fig. 3 — The medium memory after the explosive discharge, drainage end at 12.6 Gyr (RU labels)](figure_2_4_RU.png)
 
-*Fig. 2. The energy functional in three regimes and the existence threshold (labels in Russian).*
+![Fig. 4 — The dynamic hysteresis of the medium under cyclic excitation (RU labels)](figure_2_5_RU.png)
 
-![The medium memory after the explosive discharge: the drainage ends at 12.6 Gyr](figure_2_4_RU.png)
+![Fig. 5 — The regulation scale α on the SPARC sample: free fit of 146 galaxies vs the prediction (6.8); median ≈ 8 kpc (EN labels)](figure_5_8_1_EN.png)
 
-*Fig. 3. The medium memory after the explosive discharge (labels in Russian).*
-
-![The dynamic hysteresis of the medium under cyclic excitation](figure_2_5_RU.png)
-
-*Fig. 4. The dynamic hysteresis of the medium (labels in Russian).*
-
-![The regulation scale α on the SPARC sample: the free fit of 146 galaxies vs the prediction (6.8), median ≈ 8 kpc](figure_5_8_1_EN.png)
-
-*Fig. 5. The regulation scale α on the SPARC sample (labels in English).*
-
-![Illustration of the relativistic formulation of RMEP (four panels: the condensate profile, the metric at the horizon, the potential, the velocities)](figure_9_1_1_EN.png)
-
-*Fig. 6. The relativistic formulation of RMEP (labels in English).*
+![Fig. 6 — Illustration of the relativistic formulation of RMEP: condensate profile, metric at the horizon, potential, velocities (EN labels)](figure_9_1_1_EN.png)
 
 ## Reproducing the calculations
 
@@ -131,12 +130,14 @@ global failure; every text specifies which numbering it uses.
 
 This is a research hypothesis, not an established theory. The frame does not replace the Standard
 Model and general relativity: all measured quantities are accepted without recalculation.
-Open questions and the program of further checks are in Section 13 of the work.
+Open questions are listed in the summary table of open questions (7.15) and the gap-closing
+program (7.17); the program of further checks is in Section 13 of the work.
 
 ## Citation
 
 RMEP: The Regulatory Model of Empty-Space Energy and Its Connection with Dark Matter and Dark
-Energy. Version 5.0. DOI: 10.5281/zenodo.24443470
+Energy. Version 5.0. DOI: 10.5281/zenodo.24443470 (a single Zenodo record covers the whole
+corpus, including the framework part 6.0).
 
 ## License
 
